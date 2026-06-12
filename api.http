@@ -1,0 +1,15 @@
+### Create an Order
+POST http://localhost:8000/order HTTP/1.1
+Host: localhost:8000
+Content-Type: application/json
+
+{
+    "id": "order-1",
+    "price": 100.5,
+    "tax": 10.5
+}
+
+### List all Orders
+GET http://localhost:8000/order HTTP/1.1
+Host: localhost:8000
+Content-Type: application/json
